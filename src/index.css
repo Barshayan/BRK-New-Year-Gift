@@ -1,0 +1,245 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+
+@keyframes snake-glow {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 400% 50%; }
+}
+
+@keyframes gradient-shift {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+
+@keyframes border-glow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 150% 50%; }
+  100% { background-position: 300% 50%; }
+}
+
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* New Year Midnight Theme */
+    --background: 230 50% 8%;
+    --foreground: 45 100% 96%;
+
+    --card: 230 45% 12%;
+    --card-foreground: 45 100% 96%;
+
+    --popover: 230 45% 12%;
+    --popover-foreground: 45 100% 96%;
+
+    /* Gold primary */
+    --primary: 45 100% 50%;
+    --primary-foreground: 230 50% 8%;
+
+    /* Champagne secondary */
+    --secondary: 40 30% 75%;
+    --secondary-foreground: 230 50% 8%;
+
+    /* Deep purple muted */
+    --muted: 260 40% 20%;
+    --muted-foreground: 45 30% 70%;
+
+    /* Rose gold accent */
+    --accent: 350 60% 65%;
+    --accent-foreground: 45 100% 96%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 260 30% 25%;
+    --input: 260 30% 20%;
+    --ring: 45 100% 50%;
+
+    --radius: 0.75rem;
+
+    /* Custom tokens */
+    --gold: 45 100% 50%;
+    --gold-light: 45 100% 70%;
+    --midnight: 230 50% 8%;
+    --midnight-light: 230 45% 15%;
+    --silver: 220 20% 80%;
+    --champagne: 40 60% 85%;
+    --royal-purple: 270 60% 40%;
+    --star-white: 45 100% 98%;
+
+    /* Gradients */
+    --gradient-midnight: linear-gradient(180deg, hsl(260 60% 15%) 0%, hsl(230 50% 8%) 100%);
+    --gradient-gold: linear-gradient(135deg, hsl(45 100% 50%) 0%, hsl(35 100% 45%) 100%);
+    --gradient-hero: linear-gradient(180deg, hsl(260 50% 20%) 0%, hsl(230 50% 8%) 50%, hsl(230 50% 5%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(260 40% 18%) 0%, hsl(230 45% 12%) 100%);
+    --gradient-wheel: conic-gradient(
+      hsl(0 70% 55%) 0deg 45deg,
+      hsl(35 100% 50%) 45deg 90deg,
+      hsl(50 100% 50%) 90deg 135deg,
+      hsl(140 60% 45%) 135deg 180deg,
+      hsl(200 80% 50%) 180deg 225deg,
+      hsl(260 70% 55%) 225deg 270deg,
+      hsl(300 60% 50%) 270deg 315deg,
+      hsl(330 70% 50%) 315deg 360deg
+    );
+
+    /* Shadows */
+    --shadow-glow-gold: 0 0 30px hsl(45 100% 50% / 0.4);
+    --shadow-glow-soft: 0 0 60px hsl(260 60% 50% / 0.3);
+    --shadow-card: 0 20px 40px hsl(230 50% 5% / 0.5);
+
+    --sidebar-background: 230 50% 8%;
+    --sidebar-foreground: 45 100% 96%;
+    --sidebar-primary: 45 100% 50%;
+    --sidebar-primary-foreground: 230 50% 8%;
+    --sidebar-accent: 260 40% 20%;
+    --sidebar-accent-foreground: 45 100% 96%;
+    --sidebar-border: 260 30% 25%;
+    --sidebar-ring: 45 100% 50%;
+  }
+
+  .dark {
+    --background: 230 50% 8%;
+    --foreground: 45 100% 96%;
+    --card: 230 45% 12%;
+    --card-foreground: 45 100% 96%;
+    --popover: 230 45% 12%;
+    --popover-foreground: 45 100% 96%;
+    --primary: 45 100% 50%;
+    --primary-foreground: 230 50% 8%;
+    --secondary: 40 30% 75%;
+    --secondary-foreground: 230 50% 8%;
+    --muted: 260 40% 20%;
+    --muted-foreground: 45 30% 70%;
+    --accent: 350 60% 65%;
+    --accent-foreground: 45 100% 96%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 260 30% 25%;
+    --input: 260 30% 20%;
+    --ring: 45 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-card/60 backdrop-blur-xl border border-border/50 rounded-2xl;
+    background: var(--gradient-card);
+    box-shadow: var(--shadow-card);
+  }
+
+  .gold-text {
+    background: var(--gradient-gold);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .glow-gold {
+    box-shadow: var(--shadow-glow-gold);
+  }
+
+  .glow-soft {
+    box-shadow: var(--shadow-glow-soft);
+  }
+}
+
+@layer utilities {
+  /* Star animation */
+  @keyframes twinkle {
+    0%, 100% { opacity: 0.3; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.2); }
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+  }
+
+  @keyframes pulse-glow {
+    0%, 100% { box-shadow: 0 0 20px hsl(45 100% 50% / 0.3); }
+    50% { box-shadow: 0 0 40px hsl(45 100% 50% / 0.6), 0 0 60px hsl(45 100% 50% / 0.4); }
+  }
+
+  @keyframes spin-wheel {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+
+  @keyframes shimmer {
+    0% { background-position: -200% 0; }
+    100% { background-position: 200% 0; }
+  }
+
+  @keyframes bounce-in {
+    0% { transform: scale(0); opacity: 0; }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); opacity: 1; }
+  }
+
+  @keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-5px) rotate(-2deg); }
+    75% { transform: translateX(5px) rotate(2deg); }
+  }
+
+  .animate-twinkle {
+    animation: twinkle 3s ease-in-out infinite;
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .animate-pulse-glow {
+    animation: pulse-glow 2s ease-in-out infinite;
+  }
+
+  .animate-shimmer {
+    background: linear-gradient(90deg, transparent, hsl(45 100% 50% / 0.3), transparent);
+    background-size: 200% 100%;
+    animation: shimmer 2s infinite;
+  }
+
+  .animate-bounce-in {
+    animation: bounce-in 0.5s ease-out forwards;
+  }
+
+  .animate-shake {
+    animation: shake 0.5s ease-in-out;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--background));
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--muted));
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--primary) / 0.5);
+}
