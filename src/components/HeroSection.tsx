@@ -60,7 +60,7 @@ const HeroSection = ({ onScrollToChallenge }: HeroSectionProps) => {
 
       {/* Animated Banner */}
       <div className="absolute top-16 md:top-20 left-0 right-0 z-10">
-        <AnimatedBanner text="Wishing you a Happy New Year 2026 from BRK" />
+        <AnimatedBanner text="Wishing you a Happy New Year 2027 from BRK" />
       </div>
 
       {/* Main content */}
@@ -122,7 +122,7 @@ const HeroSection = ({ onScrollToChallenge }: HeroSectionProps) => {
             className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/30 backdrop-blur-sm"
           >
             <Sparkles className="w-4 h-4 text-primary" />
-            <span className="text-sm font-medium text-primary">Happy New Year 2026</span>
+            <span className="text-sm font-medium text-primary">Happy New Year 2027</span>
             <Sparkles className="w-4 h-4 text-primary" />
           </motion.div>
         </div>
@@ -189,7 +189,7 @@ const HeroSection = ({ onScrollToChallenge }: HeroSectionProps) => {
           transition={{ duration: 0.6, delay: 0.7 }}
           className="text-base sm:text-lg md:text-xl text-muted-foreground max-w-md md:max-w-lg mx-auto mb-6 md:mb-8 px-4"
         >
-          Celebrate the start of 2026 with an exciting gift reveal experience! 
+          Celebrate the start of 2027 with an exciting gift reveal experience! 
           Complete challenges, spin the wheel, and win amazing prizes!
         </motion.p>
 
