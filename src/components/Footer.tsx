@@ -14,7 +14,7 @@ const Footer = () => {
       >
         <div className="flex items-center justify-center gap-2 mb-4">
           <Sparkles className="w-4 h-4 md:w-5 md:h-5 text-primary" />
-          <span className="font-display text-xl md:text-2xl gold-text">Happy New Year 2026</span>
+          <span className="font-display text-xl md:text-2xl gold-text">Happy New Year 2027</span>
           <Sparkles className="w-4 h-4 md:w-5 md:h-5 text-primary" />
         </div>
         
@@ -49,7 +49,7 @@ const Footer = () => {
 
       {/* Animated Banner at the very bottom */}
       <div className="mt-6 md:mt-8">
-        <AnimatedBanner text="Wishing you a Happy New Year 2026 from BRK" />
+        <AnimatedBanner text="Wishing you a Happy New Year 2027 from BRK" />
       </div>
     </footer>
   );
