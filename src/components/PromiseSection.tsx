@@ -100,7 +100,7 @@ const PromiseSection = () => {
             <span className="text-xs md:text-sm font-medium text-accent">Make it Count</span>
           </div>
           <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold mb-3 md:mb-4">
-            <span className="gold-text">Seal</span> Your 2026 Promise
+            <span className="gold-text">Seal</span> Your 2027 Promise
           </h2>
           <p className="text-sm md:text-base text-muted-foreground px-4">
             What meaningful commitment will you make for the new year?
@@ -235,7 +235,7 @@ const PromiseSection = () => {
               </div>
               <p className="text-sm md:text-base text-muted-foreground flex items-center justify-center gap-2">
                 <Sparkles className="w-3 h-3 md:w-4 md:h-4 text-primary" />
-                Make 2026 amazing, {name}!
+                Make 2027 amazing, {name}!
                 <Sparkles className="w-3 h-3 md:w-4 md:h-4 text-primary" />
               </p>
             </motion.div>
