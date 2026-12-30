@@ -201,7 +201,7 @@ const MessageSection = () => {
                 Thanks for connecting, {name}! 💌
               </p>
               <p className="text-xs md:text-sm text-muted-foreground mt-3 md:mt-4">
-                Wishing you an amazing 2026!
+                Wishing you an amazing 2027!
               </p>
             </motion.div>
           )}
